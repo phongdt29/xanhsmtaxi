@@ -1,0 +1,207 @@
+[31-May-2024 17:58:03 UTC] Lỗi lịch sự kiện Cron cho hook: action_scheduler_run_queue, Mã lỗi: could_not_set, Thông báo lỗi: Không thể lưu danh sách sự kiện cron., Dữ liệu: {"schedule":"every_minute","args":["WP Cron"],"interval":60}
+[23-Sep-2024 19:16:43 UTC] Failed to load textdomain google-analytics-for-wordpress
+[23-Sep-2024 19:16:43 UTC] Path searched: google-analytics-for-wordpress/languages
+[23-Sep-2024 19:22:22 UTC] Failed to load textdomain google-analytics-for-wordpress
+[23-Sep-2024 19:22:22 UTC] Path searched: google-analytics-for-wordpress/languages
+[23-Sep-2024 19:22:22 UTC] Failed to load textdomain google-analytics-for-wordpress
+[23-Sep-2024 19:22:22 UTC] Path searched: google-analytics-for-wordpress/languages
+[23-Sep-2024 19:22:24 UTC] Failed to load textdomain google-analytics-for-wordpress
+[23-Sep-2024 19:22:24 UTC] Path searched: google-analytics-for-wordpress/languages
+[23-Sep-2024 20:08:43 UTC] Failed to load textdomain google-analytics-for-wordpress
+[23-Sep-2024 20:08:43 UTC] Path searched: google-analytics-for-wordpress/languages
+[23-Sep-2024 22:29:57 UTC] Failed to load textdomain google-analytics-for-wordpress
+[23-Sep-2024 22:29:57 UTC] Path searched: google-analytics-for-wordpress/languages
+[23-Sep-2024 22:29:58 UTC] Failed to load textdomain google-analytics-for-wordpress
+[23-Sep-2024 22:29:58 UTC] Path searched: google-analytics-for-wordpress/languages
+[23-Sep-2024 22:29:59 UTC] Failed to load textdomain google-analytics-for-wordpress
+[23-Sep-2024 22:29:59 UTC] Path searched: google-analytics-for-wordpress/languages
+[23-Sep-2024 22:29:59 UTC] Failed to load textdomain google-analytics-for-wordpress
+[23-Sep-2024 22:29:59 UTC] Path searched: google-analytics-for-wordpress/languages
+[23-Sep-2024 22:30:00 UTC] Failed to load textdomain google-analytics-for-wordpress
+[23-Sep-2024 22:30:00 UTC] Path searched: google-analytics-for-wordpress/languages
+[23-Sep-2024 23:49:23 UTC] Failed to load textdomain google-analytics-for-wordpress
+[23-Sep-2024 23:49:23 UTC] Path searched: google-analytics-for-wordpress/languages
+[23-Sep-2024 23:49:25 UTC] Failed to load textdomain google-analytics-for-wordpress
+[23-Sep-2024 23:49:25 UTC] Path searched: google-analytics-for-wordpress/languages
+[23-Sep-2024 23:49:26 UTC] Failed to load textdomain google-analytics-for-wordpress
+[23-Sep-2024 23:49:26 UTC] Path searched: google-analytics-for-wordpress/languages
+[23-Sep-2024 23:51:02 UTC] Failed to load textdomain google-analytics-for-wordpress
+[23-Sep-2024 23:51:02 UTC] Path searched: google-analytics-for-wordpress/languages
+[23-Sep-2024 23:51:03 UTC] Failed to load textdomain google-analytics-for-wordpress
+[23-Sep-2024 23:51:03 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 00:56:16 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 00:56:16 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 00:56:17 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 00:56:17 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 01:21:15 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 01:21:15 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 01:21:15 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 01:21:15 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 01:21:17 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 01:21:17 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 01:51:01 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 01:51:01 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 01:51:02 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 01:51:02 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 03:41:53 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 03:41:53 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 03:41:53 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 03:41:53 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 03:41:54 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 03:41:54 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 03:50:11 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 03:50:11 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 03:50:12 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 03:50:12 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 03:50:13 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 03:50:13 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 04:27:04 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 04:27:04 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 04:27:05 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 04:27:05 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 04:27:06 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 04:27:06 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 04:27:06 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 04:27:06 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 04:49:16 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 04:49:16 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 04:49:17 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 04:49:17 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 04:49:18 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 04:49:18 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 04:49:21 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 04:49:21 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 05:27:41 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 05:27:41 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 05:27:42 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 05:27:42 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 08:07:40 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 08:07:40 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 08:07:41 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 08:07:41 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 08:07:56 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 08:07:56 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 08:46:12 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 08:46:12 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 08:46:13 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 08:46:13 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 08:46:15 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 08:46:15 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 09:20:19 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 09:20:19 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 09:20:20 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 09:20:20 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 09:20:20 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 09:20:20 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 10:19:46 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 10:19:46 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 10:19:47 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 10:19:47 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 10:30:14 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 10:30:14 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 10:30:15 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 10:30:15 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 10:30:16 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 10:30:16 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 10:46:34 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 10:46:34 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 10:46:34 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 10:46:34 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 10:46:35 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 10:46:35 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 10:46:35 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 10:46:35 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 10:46:37 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 10:46:37 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 10:51:47 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 10:51:47 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 10:51:48 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 10:51:48 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 10:51:49 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 10:51:49 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 10:59:26 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 10:59:26 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 10:59:27 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 10:59:27 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 11:34:52 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 11:34:52 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 11:34:53 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 11:34:53 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 12:51:43 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 12:51:43 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 12:51:44 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 12:51:44 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 13:05:51 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 13:05:51 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 13:05:51 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 13:05:51 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 13:33:54 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 13:33:54 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 13:33:54 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 13:33:54 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 15:16:46 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 15:16:46 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 15:16:47 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 15:16:47 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 16:46:18 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 16:46:18 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 16:46:19 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 16:46:19 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 16:46:19 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 16:46:19 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 16:53:41 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 16:53:41 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 16:53:42 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 16:53:42 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 16:54:36 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 16:54:36 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 16:54:36 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 16:54:36 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 17:08:31 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 17:08:31 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 17:08:32 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 17:08:32 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 17:29:05 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 17:29:05 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 17:29:06 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 17:29:06 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 17:29:07 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 17:29:07 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 17:45:23 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 17:45:23 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 17:45:25 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 17:45:25 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 17:45:28 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 17:45:28 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 17:45:33 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 17:45:33 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 17:45:40 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 17:45:40 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 17:45:41 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 17:45:41 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 17:45:45 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 17:45:45 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 17:45:46 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 17:45:46 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 17:45:46 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 17:45:46 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 17:55:56 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 17:55:56 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 17:55:57 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 17:55:57 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 18:01:44 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 18:01:44 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 18:01:45 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 18:01:45 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 18:17:52 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 18:17:52 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 18:17:53 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 18:17:53 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 19:09:28 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 19:09:28 UTC] Path searched: google-analytics-for-wordpress/languages
+[24-Sep-2024 19:09:30 UTC] Failed to load textdomain google-analytics-for-wordpress
+[24-Sep-2024 19:09:30 UTC] Path searched: google-analytics-for-wordpress/languages
+[02-Mar-2026 16:26:25 UTC] MonsterInsights: Running migration 1.0.0-cache-table: Create custom cache table for improved performance
+[02-Mar-2026 16:26:25 UTC] MonsterInsights: Migration 1.0.0-cache-table completed successfully in 0.05 seconds
+[02-Mar-2026 16:26:25 UTC] MonsterInsights: Running migration 1.0.1-remove-per-user-cache: Remove per-user cache metadata (switched to site-wide cache)
+[02-Mar-2026 16:26:25 UTC] MonsterInsights: Migration 1.0.1-remove-per-user-cache completed successfully in 0.00 seconds
